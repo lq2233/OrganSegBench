@@ -1,4 +1,0 @@
-{"image": "./data_tosegmented/data_ct//001.nii.gz", "label": ["lung"], "modality": "CT", "dataset": "chest"}
-{"image": "./data_tosegmented/data_ct//003.nii.gz", "label": ["lung"], "modality": "CT", "dataset": "chest"}
-{"image": "./data_tosegmented/data_ct//005.nii.gz", "label": ["lung"], "modality": "CT", "dataset": "chest"}
-{"image": "./data_tosegmented/data_ct//002.nii.gz", "label": ["lung"], "modality": "CT", "dataset": "chest"}
