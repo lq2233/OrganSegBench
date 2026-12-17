@@ -1,11 +1,6 @@
 #!/usr/bin/env python
 # -*- coding: UTF-8 -*-
-"""
-@File ：mesh_generate_by_itk.py
-@Author ：xiongminghua
-@Email ：xiongminghua@zyheal.com
-@Date ：2022-03-08 14:03 
-"""
+
 import os
 import time
 
@@ -15,15 +10,7 @@ import vtk
 
 
 def nifti2stl(nifti_file_path: str, stl_file_path:str, thresh: float = 1, mesh_save_path: str = None, reference_path: str = None):
-    """
-    面片数据生成器
-    Args:
-        nifti_file_path:
-       stl_save_path:
 
-    Returns:
-        surface:type vtk.vtkPolyData.
-    """
     # 统计时间
     # t_start = time.clock()
     if not os.path.exists(nifti_file_path):
@@ -98,8 +85,7 @@ def nifti2stl(nifti_file_path: str, stl_file_path:str, thresh: float = 1, mesh_s
 
 if __name__ == '__main__':
     organ = 'liver'
-    # nifti_file = 'E:/第四篇文章/Code/Code_正文图像绘制V2/点云可视化/demo_data_liver'
-    # stl_path = 'E:/第四篇文章/Code/Code_正文图像绘制V2/点云可视化/demo_data_liver'
+
     nifti_file = './Sample_Data/NII/'
     stl_path = './Sample_Data/STL/'
     if not os.path.exists(stl_path):
