@@ -1,4 +1,0 @@
-{"image": "./data_tosegmented/data_mri//001.nii.gz", "label": ["liver"], "modality": "MRI", "dataset": "abdomen"}
-{"image": "./data_tosegmented/data_mri//003.nii.gz", "label": ["liver"], "modality": "MRI", "dataset": "abdomen"}
-{"image": "./data_tosegmented/data_mri//005.nii.gz", "label": ["liver"], "modality": "MRI", "dataset": "abdomen"}
-{"image": "./data_tosegmented/data_mri//002.nii.gz", "label": ["liver"], "modality": "MRI", "dataset": "abdomen"}
