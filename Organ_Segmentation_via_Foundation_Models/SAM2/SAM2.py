@@ -131,7 +131,7 @@ import time
 time0 = time.time()
 
 
-IDs=['01190626V001']
+IDs=['001']
 organ_heart = []
 for ID in IDs:
         print(ID)
