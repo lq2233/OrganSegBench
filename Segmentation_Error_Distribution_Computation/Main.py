@@ -343,7 +343,7 @@ if __name__ == "__main__":
 
     path_target = "./Reference/label_liver.stl"
     path_target_label = "./Reference/label_liver.stl"
-    # path_target_label = "C:/Users/acer/Desktop/pointcloud_data/demo_data_liver/01190718V009/LABEL_liver.stl"
+
     path_target_model ="./Reference/label_liver.stl"
     Num = 1000000
     target_label_pcd = read_stl_2_cloud(path_target_label, N= Num)
@@ -354,7 +354,6 @@ if __name__ == "__main__":
 
     # draw_distance(target_label_pcd, dists_target)
 
-    # IDs = ['01190626V001', '01200408V001', '01190718V003']
 
     IDs = sorted(os.listdir('./Sample_Data/STL/'))
     count = 0
