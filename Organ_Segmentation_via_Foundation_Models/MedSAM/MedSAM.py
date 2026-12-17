@@ -59,7 +59,7 @@ def predict_with_bbox():
     sam.to(device=device)
     predictor = SamPredictor(sam)
     
-    list_ID_quanji = ['01190626V001']
+    list_ID_quanji = ['001']
     
     print('bulid model OK!')
     for organ in organs:
